@@ -50,8 +50,9 @@ export function initCounters() {
   // The HTML holds the final value, so it reads correctly without the animation.
   if (!counters.length || !canObserve || prefersReducedMotion()) return;
 
-  counters.forEach((el) => { el.textContent = `0${el.dataset.countSuffix || ''}`; });
-
+  // Each counter drops to 0 only on its first animation frame, never up front:
+  // until a figure scrolls into view the DOM keeps the real number for search
+  // engines, link previews and anything else that reads the rendered page.
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
