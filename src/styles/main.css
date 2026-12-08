@@ -986,8 +986,7 @@
     animation-play-state: paused;
   }
 
-  .marquee-wrapper--portfolio,
-  .marquee-wrapper--testimonials {
+  .marquee-wrapper--portfolio {
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
     mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   }
@@ -997,12 +996,6 @@
     animation-duration: 42s;
   }
 
-  .marquee-track--testimonials {
-    gap: 1.25rem;
-    animation-duration: 58s;
-    animation-direction: reverse;
-  }
-
   .marquee-track--continuous:hover {
     animation-play-state: running;
   }
@@ -1010,10 +1003,6 @@
   @media (max-width: 1024px) {
     .marquee-track--portfolio {
       animation-duration: 34s;
-    }
-
-    .marquee-track--testimonials {
-      animation-duration: 46s;
     }
   }
 
