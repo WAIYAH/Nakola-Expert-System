@@ -10,3 +10,98 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="module" src="/src/main.js"></script>
   <noscript><style>.reveal{opacity:1!important;transform:none!important;animation:none!important}</style></noscript>
+
+  <!-- Sitewide entity graph. Pages refer to these nodes by @id instead of
+       repeating them; the founder's full Person node lives on his own site
+       (lucky.nakolaexpertsystems.com) under the same @id, which links the two. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService"],
+        "@id": "https://nakolaexpertsystems.com/#organization",
+        "name": "Nakola Expert Systems",
+        "alternateName": "NES",
+        "url": "https://nakolaexpertsystems.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://nakolaexpertsystems.com/#logo",
+          "url": "https://nakolaexpertsystems.com/brand/logo.png",
+          "width": 2048,
+          "height": 1039,
+          "caption": "Nakola Expert Systems"
+        },
+        "image": "https://nakolaexpertsystems.com/brand/og-image.jpg",
+        "description": "A Nairobi software engineering studio building websites, web and mobile applications, Odoo/ERP systems and AI integrations for organisations in East Africa and abroad.",
+        "slogan": "Build Smarter. Ship Faster. Grow With Confidence.",
+        "telephone": "+254715674828",
+        "email": "luckiesdabwoy@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nairobi",
+          "addressRegion": "Nairobi County",
+          "addressCountry": "KE"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Nairobi" },
+          { "@type": "Country", "name": "Kenya" },
+          { "@type": "Country", "name": "Uganda" },
+          { "@type": "Country", "name": "Tanzania" },
+          { "@type": "Country", "name": "Rwanda" }
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "priceRange": "$$",
+        "currenciesAccepted": "KES, USD",
+        "paymentAccepted": "M-Pesa, Bank Transfer, PayPal",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+254715674828",
+          "email": "luckiesdabwoy@gmail.com",
+          "areaServed": "KE",
+          "availableLanguage": "English"
+        },
+        "founder": { "@id": "https://lucky.nakolaexpertsystems.com/#person" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Software Development Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Development", "description": "Scalable web and mobile applications built with modern architectures, from MVPs to enterprise platforms." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technology Consulting", "description": "Strategic guidance on architecture, technology selection and digital roadmaps." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital Transformation", "description": "Modernising legacy systems, optimising processes and building digital capabilities." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud & DevOps", "description": "Cloud infrastructure, CI/CD pipelines and DevOps practices for reliable, scalable deployments." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Quality Assurance & Testing", "description": "Automated, manual and security testing before every release." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Managed Support & Maintenance", "description": "Ongoing maintenance, monitoring and support for live systems." } }
+          ]
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/nakola-expert-systems",
+          "https://twitter.com/NakolaExpert",
+          "https://github.com/WAIYAH"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nakolaexpertsystems.com/#website",
+        "url": "https://nakolaexpertsystems.com/",
+        "name": "Nakola Expert Systems",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://nakolaexpertsystems.com/#organization" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lucky.nakolaexpertsystems.com/#person",
+        "name": "Lucky Nakola",
+        "alternateName": "Lucky Loonkishu Nakola",
+        "url": "https://lucky.nakolaexpertsystems.com/",
+        "worksFor": { "@id": "https://nakolaexpertsystems.com/#organization" }
+      }
+    ]
+  }
+  </script>
