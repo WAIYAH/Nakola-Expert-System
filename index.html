@@ -33,60 +33,11 @@
 
   <link rel="canonical" href="https://nakolaexpertsystems.com/" />
 
-  <!-- Fonts -->
+  <!-- The hero video's poster is the largest thing painted first (and the
+       only thing on phones, where the video never plays), so fetch it early. -->
+  <link rel="preload" as="image" type="image/webp" href="assets/images/backgrounds/hero-bg-nakola-expert-systems.webp" fetchpriority="high" />
 
-  <!-- Structured Data: LocalBusiness + ProfessionalService -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["ProfessionalService", "LocalBusiness"],
-    "name": "Nakola Expert Systems",
-    "description": "Best software and website development company in Nairobi, Kenya. Affordable custom solutions — web development, mobile apps, cloud, and digital transformation for startups, SMEs, and enterprises.",
-    "url": "https://nakolaexpertsystems.com",
-    "telephone": "+254715674828",
-    "email": "luckiesdabwoy@gmail.com",
-    "priceRange": "$$",
-    "currenciesAccepted": "KES, USD",
-    "paymentAccepted": "M-Pesa, Bank Transfer, PayPal",
-    "openingHours": "Mo-Fr 08:00-18:00",
-    "foundingDate": "2021",
-    "founder": { "@type": "Person", "name": "Lucky Nakola" },
-    "areaServed": [
-      { "@type": "City", "name": "Nairobi" },
-      { "@type": "Country", "name": "Kenya" },
-      { "@type": "Country", "name": "Uganda" },
-      { "@type": "Country", "name": "Tanzania" },
-      { "@type": "Country", "name": "Rwanda" }
-    ],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Nairobi",
-      "addressLocality": "Nairobi",
-      "addressRegion": "Nairobi County",
-      "postalCode": "00100",
-      "addressCountry": "KE"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -1.2921,
-      "longitude": 36.8219
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Software Development Services",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Software Development", "description": "Full-stack web and mobile application development tailored to your business needs" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Development", "description": "Professional, responsive website design and development for businesses in Nairobi and beyond" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile App Development", "description": "Native and cross-platform mobile applications for iOS and Android" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technology Consulting", "description": "Strategic technology advisory and digital transformation consulting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud & DevOps Solutions", "description": "Cloud infrastructure, CI/CD pipelines, and deployment automation" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Managed Support", "description": "Ongoing maintenance, monitoring, and technical support for your digital products" } }
-      ]
-    },
-    "serviceType": ["Software Development","Website Development","Mobile App Development","Technology Consulting","Cloud Solutions","Digital Transformation"],
-    "sameAs": ["https://www.linkedin.com/company/nakola-expert-systems","https://github.com/WAIYAH"]
-  }
-  </script>
+  <!-- Fonts -->
 
   <!-- Structured Data: BreadcrumbList -->
   <script type="application/ld+json">
@@ -301,24 +252,26 @@
         <p class="text-sm font-semibold text-neutral-500 uppercase tracking-wider mb-2">Trusted by ambitious teams across Africa and beyond</p>
         <p class="text-xs text-neutral-500 mb-6">Startups, SMEs, and enterprise operators building serious digital products.</p>
       </div>
+      <!-- Client names as text: the old images here were copies of the NES logo,
+           not the clients' own. Swap in real logos once each client approves. -->
       <div class="marquee-wrapper">
-        <div class="marquee-track">
-          <img src="images/Background%20Images/client1.png" width="1471" height="829" alt="AMG Realtors" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client2.png" width="1571" height="890" alt="Zurimax Constructions" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client3.png" width="1471" height="829" alt="Organizers Paradise" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client4.jpg" width="1571" height="890" alt="T&amp;J Decor" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client5.jpg" width="1471" height="829" alt="Adrite Limited" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client6.png" width="1471" height="829" alt="Kotirah Investments" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <img src="images/Background%20Images/client7.jpg" width="1571" height="890" alt="Fua ChapChap Dry Cleaners" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400">
-          <!-- Duplicate set for seamless infinite loop -->
-          <img src="images/Background%20Images/client1.png" width="1471" height="829" alt="AMG Realtors" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client2.png" width="1571" height="890" alt="Zurimax Constructions" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client3.png" width="1471" height="829" alt="Organizers Paradise" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client4.jpg" width="1571" height="890" alt="T&amp;J Decor" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client5.jpg" width="1471" height="829" alt="Adrite Limited" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client6.png" width="1471" height="829" alt="Kotirah Investments" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-          <img src="images/Background%20Images/client7.jpg" width="1571" height="890" alt="Fua ChapChap Dry Cleaners" loading="lazy" decoding="async" class="h-14 md:h-16 w-auto object-contain grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition duration-400" aria-hidden="true">
-        </div>
+        <ul class="marquee-track" aria-label="Clients">
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">AMG Realtors</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">Zurimax Constructions</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">Organizers Paradise</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">T&amp;J Decor</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">Adrite Limited</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">Kotirah Investments</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition">Fua ChapChap Dry Cleaners</li>
+          <!-- Duplicate set for the seamless loop, hidden from assistive tech -->
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">AMG Realtors</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">Zurimax Constructions</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">Organizers Paradise</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">T&amp;J Decor</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">Adrite Limited</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">Kotirah Investments</li>
+          <li class="shrink-0 whitespace-nowrap font-heading font-bold text-lg md:text-xl text-neutral-500 hover:text-primary-700 transition" aria-hidden="true">Fua ChapChap Dry Cleaners</li>
+        </ul>
       </div>
     </section>
 
@@ -354,7 +307,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-purple-500/10 text-purple-300 border border-purple-500/10">Mobile</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/10">APIs</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-blue-400 hover:text-blue-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-blue-400 hover:text-blue-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Custom Software Development</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
 
           <!-- Card 2 – Technology Consulting -->
@@ -371,7 +324,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-purple-500/10 text-purple-300 border border-purple-500/10">Architecture</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-amber-500/10 text-amber-300 border border-amber-500/10">Audit</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-purple-400 hover:text-purple-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-purple-400 hover:text-purple-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Technology Consulting</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
 
           <!-- Card 3 – Digital Transformation -->
@@ -388,7 +341,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/10">Automation</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-amber-500/10 text-amber-300 border border-amber-500/10">Cloud</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Digital Transformation</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
 
           <!-- Card 4 – Cloud & DevOps -->
@@ -405,7 +358,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-purple-500/10 text-purple-300 border border-purple-500/10">Azure</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/10">CI/CD</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Cloud &amp; DevOps</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
 
           <!-- Card 5 – Quality Assurance -->
@@ -422,7 +375,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-purple-500/10 text-purple-300 border border-purple-500/10">Security</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-amber-500/10 text-amber-300 border border-amber-500/10">Performance</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Quality Assurance</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
 
           <!-- Card 6 – Managed Support -->
@@ -439,7 +392,7 @@
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/10">SLA</span>
               <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-amber-500/10 text-amber-300 border border-amber-500/10">Monitoring</span>
             </div>
-            <a href="/services" class="text-sm font-semibold text-rose-400 hover:text-rose-300 inline-flex items-center gap-1.5 transition group/link">Learn more <svg class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
+            <a href="/services" class="text-sm font-semibold text-rose-400 hover:text-rose-300 inline-flex items-center gap-1.5 transition group/link">Learn more<span class="sr-only"> about Managed Support</span> <svg aria-hidden="true" class="w-4 h-4 transition-transform group-hover/link:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></a>
           </div>
         </div>
 
@@ -689,69 +642,69 @@
         <div class="marquee-wrapper marquee-wrapper--portfolio mt-10">
           <div class="marquee-track marquee-track--portfolio marquee-track--continuous" role="list" aria-label="Portfolio project highlights">
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nes-hospitality.webp" width="1522" height="927" alt="NES Hospitality website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nes-hospitality.webp" width="1522" height="927" alt="NES Hospitality hotel booking website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">NES Hospitality</h3><p class="text-xs text-neutral-500 mt-1">Hotel and hospitality platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/swiftiba.webp" width="1897" height="1075" alt="SwifTiba healthcare booking website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/swiftiba.webp" width="1897" height="1075" alt="SwifTiba healthcare appointment booking website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">SwifTiba</h3><p class="text-xs text-neutral-500 mt-1">Healthcare booking system</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/fresh-harvest.webp" width="1688" height="911" alt="FreshHarvest website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/fresh-harvest.webp" width="1688" height="911" alt="Fresh Harvest organic produce store website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">FreshHarvest</h3><p class="text-xs text-neutral-500 mt-1">Agritech marketplace</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kiatukicks.webp" width="1660" height="925" alt="KIA TU KICKS e-commerce website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kiatukicks.webp" width="1660" height="925" alt="KIA TU KICKS sneaker store website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">KIA TU KICKS</h3><p class="text-xs text-neutral-500 mt-1">Footwear e-commerce experience</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nexus-auth.webp" width="1897" height="1080" alt="NexusAuth product website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nexus-auth.webp" width="1897" height="1080" alt="NexusAuth authentication service website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">NexusAuth</h3><p class="text-xs text-neutral-500 mt-1">Identity and access platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/instacure.webp" width="925" height="623" alt="Instacure health platform preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/instacure.webp" width="925" height="623" alt="InstaCure mental health clinic website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">Instacure</h3><p class="text-xs text-neutral-500 mt-1">Digital health service portal</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kcau-ajira.webp" width="1908" height="913" alt="KcauAjira recruitment platform preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kcau-ajira.webp" width="1908" height="913" alt="KCAU Ajira Club website, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">KcauAjira</h3><p class="text-xs text-neutral-500 mt-1">Recruitment and jobs platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem">
-              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/usafikonect.webp" width="1917" height="926" alt="UsafiKonect operations website preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
+              <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/usafikonect.webp" width="1917" height="926" alt="UsafiKonect laundry services marketplace, homepage preview" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
               <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">UsafiKonect</h3><p class="text-xs text-neutral-500 mt-1">Operational service marketplace</p></div>
             </article>
 
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nes-hospitality.webp" width="1522" height="927" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">NES Hospitality</h3><p class="text-xs text-neutral-500 mt-1">Hotel and hospitality platform</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">NES Hospitality</p><p class="text-xs text-neutral-500 mt-1">Hotel and hospitality platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/swiftiba.webp" width="1897" height="1075" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">SwifTiba</h3><p class="text-xs text-neutral-500 mt-1">Healthcare booking system</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">SwifTiba</p><p class="text-xs text-neutral-500 mt-1">Healthcare booking system</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/fresh-harvest.webp" width="1688" height="911" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">FreshHarvest</h3><p class="text-xs text-neutral-500 mt-1">Agritech marketplace</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">FreshHarvest</p><p class="text-xs text-neutral-500 mt-1">Agritech marketplace</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kiatukicks.webp" width="1660" height="925" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">KIA TU KICKS</h3><p class="text-xs text-neutral-500 mt-1">Footwear e-commerce experience</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">KIA TU KICKS</p><p class="text-xs text-neutral-500 mt-1">Footwear e-commerce experience</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/nexus-auth.webp" width="1897" height="1080" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">NexusAuth</h3><p class="text-xs text-neutral-500 mt-1">Identity and access platform</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">NexusAuth</p><p class="text-xs text-neutral-500 mt-1">Identity and access platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/instacure.webp" width="925" height="623" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">Instacure</h3><p class="text-xs text-neutral-500 mt-1">Digital health service portal</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">Instacure</p><p class="text-xs text-neutral-500 mt-1">Digital health service portal</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/kcau-ajira.webp" width="1908" height="913" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">KcauAjira</h3><p class="text-xs text-neutral-500 mt-1">Recruitment and jobs platform</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">KcauAjira</p><p class="text-xs text-neutral-500 mt-1">Recruitment and jobs platform</p></div>
             </article>
             <article class="card card-elevated p-0 overflow-hidden group shrink-0 w-[280px] sm:w-[320px] lg:w-[360px]" role="listitem" aria-hidden="true">
               <figure class="aspect-[16/9] overflow-hidden"><img src="images/WEBSITES/usafikonect.webp" width="1917" height="926" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover transition duration-500 group-hover:scale-105"></figure>
-              <div class="p-4"><h3 class="font-bold text-neutral-900 text-sm">UsafiKonect</h3><p class="text-xs text-neutral-500 mt-1">Operational service marketplace</p></div>
+              <div class="p-4"><p class="font-bold text-neutral-900 text-sm">UsafiKonect</p><p class="text-xs text-neutral-500 mt-1">Operational service marketplace</p></div>
             </article>
           </div>
         </div>
