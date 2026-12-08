@@ -1,11 +1,32 @@
 # Nakola Expert Systems — robots.txt
 # https://nakolaexpertsystems.com
+#
+# Every page is open to search engines and AI search assistants; AI training
+# crawlers are blocked below. Pages that should stay out of results (privacy,
+# terms) carry a noindex meta tag instead: blocking them here would stop
+# crawlers from ever reading that tag.
+
+# AI model-training crawlers: blocked (owner's decision, 2026-12-08). Search
+# engines and the AI search assistants below can still read and cite the site.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Allow: /
 
 User-agent: *
 Allow: /
 
 Sitemap: https://nakolaexpertsystems.com/sitemap.xml
-
-# Disallow build artifacts
-Disallow: /src/
-Disallow: /node_modules/

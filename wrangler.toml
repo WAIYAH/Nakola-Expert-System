@@ -1,6 +1,12 @@
 name = "nakola-expert-system"
+main = "worker/index.js"
 compatibility_date = "2026-08-31"
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
 not_found_handling = "404-page"
+# Pages (and robots.txt, sitemap.xml) go through worker/index.js first so the
+# www host can be redirected; static files skip it and are served directly,
+# which keeps Worker invocations (and free-plan usage) to page loads only.
+run_worker_first = ["/*", "!/assets/*", "!/brand/*", "!/videos/*"]
