@@ -5,3 +5,10 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; object-src 'none'
+
+# Vite puts a content hash in every file name under /assets/, so a changed file
+# always gets a new URL: browsers and Cloudflare can keep these for a year
+# without asking again. HTML is left on Cloudflare's default (revalidate every
+# visit) so a deploy shows up straight away.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
